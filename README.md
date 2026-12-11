@@ -1,6 +1,6 @@
 <div align="center">
 
-file:///e%3A/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/EVEUltra/eve_ore_tool/corp_logo.png
+<img src="https://images.evetech.net/corporations/98847187/logo?size=256" width="112" alt="Virgo Galactic Alliances [-VGA] Logo" />
 
 # Capsuleer Deck · 克隆人终端
 
